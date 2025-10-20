@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flask Terminal</title>
+  <link rel="icon" href="{{ url_for('static', filename='assets/favicon.ico') }}" type="image/x-icon">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles/default.css') }}">
+</head>
+<body>
+  <main id="terminal">
+    <h1> Flask Terminal</h1>
+
+    <section id="input-area">
+      <input type="text" id="command" placeholder="Enter command..." autofocus />
+      <button id="run-btn" onclick="runCommand()">Run</button>
+    </section>
+
+    <section id="output-area">
+      <h2>Output</h2>
+      <pre id="output"></pre>
+    </section>
+
+    <section id="history-area">
+      <h2>Command History</h2>
+      <div id="history"></div>
+      <button onclick="clearHistory()">Clear History</button>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='scripts/terminal.js') }}"></script>
+</body>
+</html>
