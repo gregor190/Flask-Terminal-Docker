@@ -3,7 +3,7 @@ FROM python:3.11-slim
 # Set working directory
 WORKDIR /app
 
-# Copy scrolls
+# Copy application files
 COPY . .
 
 # Install dependencies

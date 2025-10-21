@@ -1,0 +1,25 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and history scrolls
+logs/*
+!logs/.gitkeep
+
+# Environment and secrets
+.env
+
+# Docker and devcontainer
+*.tar
+*.log
+.dockerignore
+.devcontainer/
+
+# VS Code shrine config
+.vscode/
+
+# OS relics
+.DS_Store
+Thumbs.db
