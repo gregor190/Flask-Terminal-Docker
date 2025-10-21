@@ -17,7 +17,7 @@ A simple, browser-based terminal built with Flask. It allows safe execution of s
 ## Quick Start (Docker)
 
 ```bash
-git clone https://github.com/yourname/flask-terminal.git
+git clone https://github.com/gregor190/flask-terminal.git
 cd flask-terminal
 docker compose up --build
 ```
